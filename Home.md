@@ -4,5 +4,11 @@ Ce plugin est développé sous **ModKit**, vous devrez également [télécharger
 Glissez les fichiers `mapper.dll`, `modkit.dll` et `AAMenu.dll` dans le dossier **Plugins** de votre serveur.  
 L'installation est terminée !
 
+## 📌 Comment l'utiliser
+Pour accéder au panel du plugin Mapper, vous devez être administrateur sur votre serveur.  
+Ensuite vous pouvez y accéder :  
+- Par le panel **AAMenu** (touche P par défaut) -> **Administration** -> **Plugins** -> **Mapper**
+- En accès rapide avec la commande **/mapper**
+
 ## 🔥 Problèmes rencontrés
 _Les soucis rapportés par la communauté seront inscrits ici, accompagnés de leurs solutions au fur et à mesure._
