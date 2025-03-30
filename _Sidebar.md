@@ -3,6 +3,6 @@
 ### 📒 Documentation
 - [Installer Mapper](https://github.com/Aarnow/NovaLife_Mapper/wiki/Installation#-installer-mapper-sur-votre-serveur)
 - [Problèmes rencontrés](https://github.com/Aarnow/NovaLife_Mapper/wiki/Installation#-probl%C3%A8mes-rencontr%C3%A9s)
-- Comment l'utiliser
+- [Comment l'utiliser](https://github.com/Aarnow/NovaLife_Mapper/wiki#-comment-lutiliser)
 - Fonctionnalités
 - Effectuer des suggestions
