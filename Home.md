@@ -12,6 +12,7 @@ Ensuite vous pouvez y accéder :
 
 ## ▶️ Fonctionnalités
 - 
+![image](https://github.com/user-attachments/assets/b2264eb6-ac2b-4490-9a13-a072545b4d81)
 
 ## 🔥 Problèmes rencontrés
 _Les soucis rapportés par la communauté seront inscrits ici, accompagnés de leurs solutions au fur et à mesure._
