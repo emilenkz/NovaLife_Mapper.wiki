@@ -41,5 +41,5 @@ Vous exportez une sauvegarde depuis un serveur sous la forme d'un fichier JSON a
 _Les soucis rapportés par la communauté seront inscrits ici, accompagnés de leurs solutions au fur et à mesure._
 
 ## Reporter un bug ou/et faire des suggestions
-Merci de bien vouloir [créer une issue](https://github.com/Aarnow/NovaLife_Mapper/issues).
+Merci de bien vouloir [créer une issue](https://github.com/Aarnow/NovaLife_Mapper/issues).  
 Si vous n'avez pas de compte GitHub, vous pouvez passer par le post discord présentant ce plugin.
