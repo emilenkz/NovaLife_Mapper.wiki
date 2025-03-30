@@ -10,5 +10,8 @@ Ensuite vous pouvez y accéder :
 - Par le panel **AAMenu** (touche P par défaut) -> **Administration** -> **Plugins** -> **Mapper**
 - En accès rapide avec la commande **/mapper**
 
+## ▶️ Fonctionnalités
+- 
+
 ## 🔥 Problèmes rencontrés
 _Les soucis rapportés par la communauté seront inscrits ici, accompagnés de leurs solutions au fur et à mesure._
