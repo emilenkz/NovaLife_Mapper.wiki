@@ -1,7 +1,7 @@
 ![mapper-thumbnail](https://i.ibb.co/39P6q1yL/post-discord-mapper.png)
 
 ### 📒 Installation
-[Installation](https://github.com/Aarnow/NovaLife_Mapper/wiki/Installation)
+[Installer Mapper](https://github.com/Aarnow/NovaLife_Mapper/wiki/Installation#-installer-mapper-sur-votre-serveur)
 
 ### 📒 Comment l'utiliser
 [Comment l'utiliser](https://github.com/Aarnow/NovaLife_Mapper/wiki/Comment-l'utiliser)
