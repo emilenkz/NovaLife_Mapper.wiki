@@ -11,7 +11,8 @@ Ensuite vous pouvez y accéder :
 - En accès rapide avec la commande **/mapper**
 
 ## ▶️ Fonctionnalités
-- 
+Il est important de comprendre que vous n'exportez ou n'importez pas directement une sauvegarde en tant que telle.  
+Vous exportez une sauvegarde depuis un serveur afin de pouvoir l'importer dans les sauvegardes d'un autre serveur.  
 ![image](https://github.com/user-attachments/assets/b2264eb6-ac2b-4490-9a13-a072545b4d81)
 
 ## 🔥 Problèmes rencontrés
