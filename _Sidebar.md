@@ -8,4 +8,4 @@
   - [Importation/Exportation](https://github.com/Aarnow/NovaLife_Mapper/wiki#pour-partager-votre-d%C3%A9coration-%C3%A0-dautres-serveurs-vous-devez)
   - [Partager votre décoration](https://github.com/Aarnow/NovaLife_Mapper/wiki#pour-partager-votre-d%C3%A9coration-%C3%A0-dautres-serveurs-vous-devez)
   - [Installer une décoration](https://github.com/Aarnow/NovaLife_Mapper/wiki#pour-installer-la-d%C3%A9coration-dun-autre-serveur-vous-devez)
-- Bugs & Suggestions
+- [Bugs & Suggestions](https://github.com/Aarnow/NovaLife_Mapper/wiki#reporter-un-bug-ouet-faire-des-suggestions)
