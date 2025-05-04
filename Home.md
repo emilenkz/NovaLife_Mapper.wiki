@@ -30,7 +30,7 @@ Vous exportez une sauvegarde depuis un serveur sous la forme d'un fichier JSON a
 - Récupérer le fichier JSON généré à l'emplacement indiqué et le partager avec quiconque souhaite utiliser votre décoration !
 
 ### Pour installer la décoration d'un autre serveur, vous devez:
-- Déposer le fichier JSON dans votre dossier `Plugins/ModKit/Mapper`.
+- Déposer le fichier JSON dans votre dossier `Plugins/ModKit/Mapper/Partage`.
 - Lancer votre jeu et ouvrir le panel Mapper.
 - Cliquer sur "Importer une sauvegarde".
 - Sélectionner le fichier souhaité.
